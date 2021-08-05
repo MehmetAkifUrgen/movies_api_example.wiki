@@ -1,1 +1,1 @@
-![Home Screen](file:///C:/Users/AK47IF/Desktop/Screenshot_1628167834.png)Welcome to the movies_api_example wiki!
+![Home Screen](https://ibb.co/Qbx5txg)Welcome to the movies_api_example wiki!
